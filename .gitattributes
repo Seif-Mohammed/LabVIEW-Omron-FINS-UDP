@@ -1,0 +1,7 @@
+*.vi binary
+*.ctl binary
+*.dll binary
+*.png binary
+*.lvlib -text
+*.lvproj -text
+benchmark/* linguist-documentation

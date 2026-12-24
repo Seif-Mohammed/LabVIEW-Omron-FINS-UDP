@@ -1,0 +1,8 @@
+*.aliases
+*.lvlps
+*.UserState/
+*.pdb
+*.exe
+Config/
+Log/
+preview/

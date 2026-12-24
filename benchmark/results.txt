@@ -1,0 +1,3 @@
+5000 verified pairs in 0.3848 s, 25988 operations/s
+Write in us: median 26.60, p95 82.70, p99 125.40
+Read in us: median 26.60, p95 83.50, p99 130.30
